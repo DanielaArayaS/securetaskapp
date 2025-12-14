@@ -1,0 +1,7 @@
+{
+  "name": "SecureTasksApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

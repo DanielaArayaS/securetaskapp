@@ -1,0 +1,6 @@
+{
+  "appId": "com.securetasks.app",
+  "appName": "SecureTasksApp",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
